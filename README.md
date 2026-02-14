@@ -16,7 +16,7 @@ Answers are context-aware — the plugin reads your current mode, filetype, inst
 
 ```lua
 {
-  "tejash/nvim-sensei",
+  "tejas-hosamani/nvim-sensei",
   config = function()
     require("nvim-sensei").setup({
       model = "llama3", -- set to whatever model you have in Ollama
@@ -29,7 +29,7 @@ Answers are context-aware — the plugin reads your current mode, filetype, inst
 
 ```lua
 use {
-  "tejash/nvim-sensei",
+  "tejas-hosamani/nvim-sensei",
   config = function()
     require("nvim-sensei").setup({
       model = "llama3",
