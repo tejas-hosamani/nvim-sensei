@@ -4,6 +4,8 @@ A Neovim plugin that connects to a local [Ollama](https://ollama.com) instance t
 
 Answers are context-aware — the plugin reads your current mode, filetype, installed plugins, leader key, and more to give you personalized responses instead of generic ones.
 
+![alt text](./images/screenshot.png)
+
 ## Requirements
 
 - Neovim >= 0.9
@@ -40,12 +42,12 @@ use {
 
 ## Usage
 
-| Action | Key / Command |
-|---|---|
-| Open chat | `<leader>ns` |
+| Action               | Key / Command           |
+| -------------------- | ----------------------- |
+| Open chat            | `<leader>ns`            |
 | Ask another question | `<CR>` (in chat window) |
-| Close chat | `<Esc>` or `q` |
-| Open chat (command) | `:NvimSensei` |
+| Close chat           | `<Esc>` or `q`          |
+| Open chat (command)  | `:NvimSensei`           |
 
 1. Press `<leader>ns` to open the chat
 2. Type your question (e.g. "how do I delete a word?")
